@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario Validado</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Registro</h2>
+    <form id="registroForm">
+
+        <div class="input-group">
+            <input type="text" id="nombre" required>
+            <label>Nombre</label>
+        </div>
+
+        <div class="input-group">
+            <input type="text" id="apellido" required>
+            <label>Apellido</label>
+        </div>
+
+        <div class="input-group">
+            <input type="text" id="dni" required maxlength="8">
+            <label>DNI</label>
+        </div>
+
+        <div class="input-group">
+            <input type="email" id="gmail" required>
+            <label>Correo Gmail</label>
+        </div>
+
+        <div class="input-group">
+            <input type="text" id="celular" required maxlength="9">
+            <label>Número de celular</label>
+        </div>
+
+        <button type="submit">Enviar</button>
+
+        <p id="mensaje"></p>
+
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
